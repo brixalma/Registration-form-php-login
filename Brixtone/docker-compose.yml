@@ -1,0 +1,14 @@
+services:
+
+  build:
+    image: php:apache
+    ports:
+      - "80:8080"
+      - 443:443
+    environment:
+      - MYSQL_ROOT_PPASSWORD=root
+      - MYSQL_DATBASE=
+      - MYSQL_USERNAME=php_user
+      - MYSQL_PASSWORD=pass
+    volumes:
+      - ./src:/var/www/html
